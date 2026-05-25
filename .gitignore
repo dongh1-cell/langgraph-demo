@@ -1,0 +1,22 @@
+# API keys - 绝对不要提交
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 运行结果 (可选保留)
+results/
+
+# OS
+.DS_Store
+Thumbs.db
